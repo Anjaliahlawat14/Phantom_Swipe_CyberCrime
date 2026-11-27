@@ -1,0 +1,26 @@
+[
+  {
+    "app_name": "CardSync Pro",
+    "package": "com.fakefin.cardsyncpro",
+    "install_source": "sideloaded (unknown sources enabled)",
+    "install_date": "2026-10-11 14:00:00",
+    "permissions": [
+      "BLUETOOTH",
+      "INTERNET",
+      "WRITE_EXTERNAL_STORAGE",
+      "ACCESS_FINE_LOCATION"
+    ],
+    "notes": "Receives track-data dumps from paired skimmer over BLE; uploads to remote C2 endpoint."
+  },
+  {
+    "app_name": "QuickCheckout",
+    "package": "com.shadowpay.quickcheckout",
+    "install_source": "sideloaded",
+    "install_date": "2026-10-13 09:30:00",
+    "permissions": [
+      "INTERNET",
+      "READ_SMS"
+    ],
+    "notes": "Used to place fraudulent online purchases with cloned card data and intercept OTP SMS for 3-D Secure bypass."
+  }
+]

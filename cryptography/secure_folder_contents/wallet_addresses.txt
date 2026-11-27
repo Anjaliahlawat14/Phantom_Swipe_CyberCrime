@@ -1,0 +1,2 @@
+BTC (dummy/test): bc1qxytestdummywalletaddress000000000
+Payment history reference: INV-20261105-04

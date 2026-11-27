@@ -1,0 +1,16 @@
+=== Dictionary Attack Log: password_protected_evidence.zip ===
+Wordlist: wordlist.txt (15 candidates)
+
+[01/15] trying 'password' ... fail
+[02/15] trying 'password123' ... fail
+[03/15] trying 'admin123' ... fail
+[04/15] trying 'qwerty123' ... fail
+[05/15] trying 'letmein' ... fail
+[06/15] trying 'delhi123' ... fail
+[07/15] trying 'swipe2024' ... fail
+[08/15] trying 'swipe123' ... SUCCESS
+
+[+] Password recovered: 'swipe123'
+[+] Attempts needed: 8
+[+] Time elapsed: 0.0090 seconds
+[+] Contents extracted to /tmp/cracked_output/

@@ -1,0 +1,10 @@
+{
+  "device_model": "MSR-X9-Clone (generic Bluetooth overlay skimmer)",
+  "firmware_version": "1.4.2-mod",
+  "capture_mode": "track1+track2",
+  "storage": "onboard 8MB flash, Bluetooth BLE exfiltration",
+  "bluetooth_mac": "DE:AD:BE:EF:13:37",
+  "last_sync_timestamp": "2026-10-23 23:41:00",
+  "paired_device_label": "PHN-01 (seized phone, see phone_device/)",
+  "capture_count": 10
+}

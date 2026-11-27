@@ -1,0 +1,61 @@
+name: Validate Repository Structure
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate-structure:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check required files and folders exist
+        run: |
+          set -e
+          required_paths=(
+            "README.md"
+            "AUTHORSHIP.md"
+            "docs/cybercrime_taxonomy.md"
+            "evidence/skimmer_device"
+            "evidence/phone_device"
+            "chain_of_custody/chain_of_custody_form.md"
+            "hashes/sha256_hashes.txt"
+            "analysis/search_strategy_and_log.md"
+            "cryptography/password_protected_evidence.zip"
+            "cryptography/crack_dictionary_attack.py"
+            "cryptography/cracking_report.md"
+            "tools/generate_evidence.py"
+            "tools/hash_generator.py"
+          )
+          missing=0
+          for p in "${required_paths[@]}"; do
+            if [ ! -e "$p" ]; then
+              echo "::error::Missing required path: $p"
+              missing=1
+            else
+              echo "OK: $p"
+            fi
+          done
+          if [ "$missing" -eq 1 ]; then
+            echo "Repository structure validation FAILED."
+            exit 1
+          fi
+          echo "Repository structure validation PASSED."
+
+      - name: Verify evidence hash manifest is well-formed
+        run: |
+          set -e
+          if ! grep -qE "^[0-9a-f]{64}  " hashes/sha256_hashes.txt; then
+            echo "::error::sha256_hashes.txt does not contain valid SHA-256 lines."
+            exit 1
+          fi
+          echo "Hash manifest format OK."
+
+      - name: Recompute and verify SHA-256 hashes
+        run: |
+          set -e
+          sha256sum -c hashes/sha256_hashes.txt

@@ -1,0 +1,7 @@
+timestamp,from,to,message
+"2026-10-22 21:05:00","+91-9XXXXXXX12","+91-9XXXXXXX45","Skimmer synced, 10 new dumps ready for encoding."
+"2026-10-22 21:07:00","+91-9XXXXXXX45","+91-9XXXXXXX12","Good. Send batch to the usual drop, I'll encode onto blanks tonight."
+"2026-10-24 10:30:00","+91-9XXXXXXX45","+91-9XXXXXXX99","Need 50 blank cards + MSR605 by Friday, same rate as last time."
+"2026-10-26 08:02:00","+91-9XXXXXXX12","+91-9XXXXXXX45","ATM at City Mall camera was repositioned, use the Sector-14 one instead."
+"2026-10-29 19:44:00","+91-9XXXXXXX45","+91-9XXXXXXX12","Card from batch 3 flagged/blocked already, slow down on reused BINs."
+"2026-11-01 22:10:00","+91-9XXXXXXX12","+91-9XXXXXXX45","Online order placed with cloned card 4111...1111, shipping to drop address B."
